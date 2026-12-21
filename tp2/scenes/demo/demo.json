@@ -1,0 +1,2813 @@
+{
+  "yasf": {
+    "globals": {
+      "background": {
+        "r": 0.0,
+        "g": 0.0,
+        "b": 0.0
+      },
+      "ambient": {
+        "r": 0.7,
+        "g": 0.7,
+        "b": 0.7
+      },
+      "fog": {
+        "color": {
+          "r": 0.0,
+          "g": 0.0,
+          "b": 0.0
+        },
+        "near": 1000.0,
+        "far": 3000.0
+      },
+      "skybox": {
+        "size": {
+          "x": 500.0,
+          "y": 300.0,
+          "z": 1000.0
+        },
+        "center": {
+          "x": 0.0,
+          "y": 149.0,
+          "z": 200
+        },
+        "emissive": {
+          "r": 0.0,
+          "g": 0.0,
+          "b": 0.0
+        },
+        "intensity": 1.0,
+        "front": "scenes/demo/textures/front.jpg",
+        "back": "scenes/demo/textures/back.jpg",
+        "left": "scenes/demo/textures/left.jpg",
+        "right": "scenes/demo/textures/right.jpg",
+        "up": "scenes/demo/textures/top.jpg",
+        "down": "scenes/demo/textures/floor.jpg"
+      }
+    },
+    "textures": {
+      "walltex": {
+        "filepath": "scenes/demo/textures/stone_wall.jpg"
+      },
+      "wallbumptex": {
+        "filepath": "scenes/demo/textures/stone_wall_bump.jpg"
+      },
+      "floortex": {
+        "filepath": "scenes/demo/textures/floor.jpg",
+        "mipmap0": "scenes/demo/textures/floor.jpg",
+        "mipmap1": "scenes/demo/textures/floor_1.jpg",
+        "mipmap2": "scenes/demo/textures/floor_2.jpg"
+      },
+      "boxtoptex": {
+        "filepath": "scenes/demo/csTextures/MltryCrteTp.png"
+      },
+      "boxside1tex": {
+        "filepath": "scenes/demo/csTextures/MltryCrteSd.png"
+      },
+      "boxside2tex": {
+        "filepath": "scenes/demo/csTextures/MltryCrteSd2.png"
+      },
+      "metalwalltex": {
+        "filepath": "scenes/demo/textures/metal.jpg"
+      },
+      "rustymetaltex": {
+        "filepath": "scenes/demo/textures/rusty_metal.jpg"
+      },
+      "sandbagtex": {
+        "filepath": "scenes/demo/textures/sandbag.jpg"
+      },
+      "flagtex": {
+        "filepath": "scenes/demo/textures/flag.mp4",
+        "isVideo": true
+      },
+      "rugtex": {
+        "filepath": "scenes/demo/textures/rug.jpg"
+      },
+      "barrertex": {
+        "filepath": "scenes/demo/textures/barrer.jpg"
+      },
+      "barrerbasetex": {
+        "filepath": "scenes/demo/textures/barrel_base.jpg"
+      },
+      "tabletex": {
+        "filepath": "scenes/demo/textures/table.png"
+      }
+    },
+    "materials": {
+      "floorapp": {
+        "emissive": {
+          "r": 0.0,
+          "g": 0.0,
+          "b": 0.0
+        },
+        "color": {
+          "r": 0.8,
+          "g": 0.8,
+          "b": 0.8
+        },
+        "specular": {
+          "r": 0.0,
+          "g": 0.0,
+          "b": 0.0
+        },
+        "shininess": 0.0,
+        "transparent": false,
+        "opacity": 1.0,
+        "textureref": "floortex",
+        "texlength_s": 1,
+        "texlength_t": 1,
+        "twosided": true
+      },
+      "boxtopapp": {
+        "emissive": {
+          "r": 0.0,
+          "g": 0.0,
+          "b": 0.0
+        },
+        "color": {
+          "r": 0.4035,
+          "g": 0.4386,
+          "b": 0.1579
+        },
+        "specular": {
+          "r": 0.0,
+          "g": 0.0,
+          "b": 0.0
+        },
+        "shininess": 0.0,
+        "transparent": false,
+        "opacity": 1.0,
+        "textureref": "boxtoptex",
+        "texlength_s": 1,
+        "texlength_t": 1,
+        "twosided": true
+      },
+      "boxside1app": {
+        "emissive": {
+          "r": 0.0,
+          "g": 0.0,
+          "b": 0.0
+        },
+        "color": {
+          "r": 0.4035,
+          "g": 0.4386,
+          "b": 0.1579
+        },
+        "specular": {
+          "r": 0.0,
+          "g": 0.0,
+          "b": 0.0
+        },
+        "shininess": 0.0,
+        "transparent": false,
+        "opacity": 1.0,
+        "textureref": "boxside1tex",
+        "texlength_s": 1,
+        "texlength_t": 1,
+        "twosided": true
+      },
+      "boxside2app": {
+        "emissive": {
+          "r": 0.0,
+          "g": 0.0,
+          "b": 0.0
+        },
+        "color": {
+          "r": 0.4035,
+          "g": 0.4386,
+          "b": 0.1579
+        },
+        "specular": {
+          "r": 0.0,
+          "g": 0.0,
+          "b": 0.0
+        },
+        "shininess": 0.0,
+        "transparent": false,
+        "opacity": 1.0,
+        "textureref": "boxside2tex",
+        "texlength_s": 1,
+        "texlength_t": 1,
+        "twosided": true
+      },
+      "wallapp": {
+        "emissive": {
+          "r": 0.0,
+          "g": 0.0,
+          "b": 0.0
+        },
+        "color": {
+          "r": 0.8,
+          "g": 0.8,
+          "b": 0.8
+        },
+        "specular": {
+          "r": 0.0,
+          "g": 0.0,
+          "b": 0.0
+        },
+        "shininess": 0.0,
+        "transparent": false,
+        "opacity": 1.0,
+        "textureref": "walltex",
+        "texlength_s": 1,
+        "texlength_t": 1,
+        "twosided": true,
+        "bumpref": "wallbumptex",
+        "bumpscale": 10.0
+      },
+      "metalwallapp": {
+        "emissive": {
+          "r": 0.0,
+          "g": 0.0,
+          "b": 0.0
+        },
+        "color": {
+          "r": 0.8,
+          "g": 0.8,
+          "b": 0.8
+        },
+        "specular": {
+          "r": 0.0,
+          "g": 0.0,
+          "b": 0.0
+        },
+        "shininess": 0.0,
+        "transparent": false,
+        "opacity": 1.0,
+        "textureref": "metalwalltex",
+        "texlength_s": 1,
+        "texlength_t": 1,
+        "twosided": true
+      },
+      "rustymetalapp": {
+        "emissive": {
+          "r": 0.0,
+          "g": 0.0,
+          "b": 0.0
+        },
+        "color": {
+          "r": 0.8,
+          "g": 0.8,
+          "b": 0.8
+        },
+        "specular": {
+          "r": 0.0,
+          "g": 0.0,
+          "b": 0.0
+        },
+        "shininess": 0.0,
+        "transparent": false,
+        "opacity": 1.0,
+        "textureref": "rustymetaltex",
+        "texlength_s": 1,
+        "texlength_t": 1,
+        "twosided": true
+      },
+      "sandbagapp": {
+        "emissive": {
+          "r": 0.0,
+          "g": 0.0,
+          "b": 0.0
+        },
+        "color": {
+          "r": 0.8,
+          "g": 0.8,
+          "b": 0.8
+        },
+        "specular": {
+          "r": 0.0,
+          "g": 0.0,
+          "b": 0.0
+        },
+        "shininess": 0.0,
+        "transparent": false,
+        "opacity": 1.0,
+        "textureref": "sandbagtex",
+        "texlength_s": 1,
+        "texlength_t": 1,
+        "twosided": true
+      },
+      "flagapp": {
+        "color": {
+          "r": 1,
+          "g": 1,
+          "b": 1
+        },
+        "emissive": {
+          "r": 0.0,
+          "g": 0.0,
+          "b": 0.0
+        },
+        "specular": {
+          "r": 0.8,
+          "g": 0.8,
+          "b": 0.8
+        },
+        "shininess": 10.0,
+        "transparent": false,
+        "opacity": 1.0,
+        "twosided": true,
+        "textureref": "flagtex"
+      },
+      "flagpoleapp": {
+        "color": {
+          "r": 0.3,
+          "g": 0.3,
+          "b": 0.3
+        },
+        "emissive": {
+          "r": 0.0,
+          "g": 0.0,
+          "b": 0.0
+        },
+        "specular": {
+          "r": 0.8,
+          "g": 0.8,
+          "b": 0.8
+        },
+        "shininess": 50,
+        "transparent": false,
+        "opacity": 1.0,
+        "twosided": true
+      },
+      "rugapp": {
+        "emissive": {
+          "r": 0.0,
+          "g": 0.0,
+          "b": 0.0
+        },
+        "color": {
+          "r": 0.8,
+          "g": 0.8,
+          "b": 0.8
+        },
+        "specular": {
+          "r": 0.0,
+          "g": 0.0,
+          "b": 0.0
+        },
+        "shininess": 0.0,
+        "transparent": false,
+        "opacity": 1.0,
+        "textureref": "rugtex",
+        "texlength_s": 1,
+        "texlength_t": 1,
+        "twosided": true
+      },
+      "barrerapp": {
+        "emissive": {
+          "r": 0.0,
+          "g": 0.0,
+          "b": 0.0
+        },
+        "color": {
+          "r": 0.8,
+          "g": 0.8,
+          "b": 0.8
+        },
+        "specular": {
+          "r": 0.0,
+          "g": 0.0,
+          "b": 0.0
+        },
+        "shininess": 0.0,
+        "transparent": false,
+        "opacity": 1.0,
+        "textureref": "barrertex",
+        "texlength_s": 1,
+        "texlength_t": 1,
+        "twosided": true
+      },
+      "barrerbaseapp": {
+        "emissive": {
+          "r": 0.0,
+          "g": 0.0,
+          "b": 0.0
+        },
+        "color": {
+          "r": 0.8,
+          "g": 0.8,
+          "b": 0.8
+        },
+        "specular": {
+          "r": 0.0,
+          "g": 0.0,
+          "b": 0.0
+        },
+        "shininess": 0.0,
+        "transparent": false,
+        "opacity": 1.0,
+        "textureref": "barrerbasetex",
+        "texlength_s": 1,
+        "texlength_t": 1,
+        "twosided": true
+      },
+      "tableapp": {
+        "emissive": {
+          "r": 0.0,
+          "g": 0.0,
+          "b": 0.0
+        },
+        "color": {
+          "r": 0.8,
+          "g": 0.8,
+          "b": 0.8
+        },
+        "specular": {
+          "r": 0,
+          "g": 0,
+          "b": 0
+        },
+        "shininess": 5.0,
+        "transparent": false,
+        "opacity": 1.0,
+        "textureref": "tabletex",
+        "texlength_s": 1,
+        "texlength_t": 1,
+        "twosided": true
+      },
+      "polygonyellowapp": {
+        "emissive": {
+          "r": 0.0,
+          "g": 0.0,
+          "b": 0.0
+        },
+        "color": {
+          "r": 1,
+          "g": 1,
+          "b": 0
+        },
+        "specular": {
+          "r": 0,
+          "g": 0,
+          "b": 0
+        },
+        "shininess": 10.0,
+        "transparent": true,
+        "opacity": 0.5,
+        "twosided": true
+      },
+      "polygongreenapp": {
+        "emissive": {
+          "r": 0.0,
+          "g": 0.0,
+          "b": 0.0
+        },
+        "color": {
+          "r": 0,
+          "g": 1,
+          "b": 0.05
+        },
+        "specular": {
+          "r": 0,
+          "g": 0,
+          "b": 0
+        },
+        "shininess": 10.0,
+        "transparent": true,
+        "opacity": 0.5,
+        "twosided": true
+      }
+    },
+    "cameras": {
+      "initial": "cam1",
+      "cam1": {
+        "type": "perspective",
+        "angle": 90,
+        "near": 0.1,
+        "far": 1000,
+        "location": {
+          "x": 150,
+          "y": 200,
+          "z": 150
+        },
+        "target": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      },
+      "cam2": {
+        "type": "orthogonal",
+        "near": 10,
+        "far": 1000,
+        "location": {
+          "x": 0,
+          "y": 15,
+          "z": -15
+        },
+        "target": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "left": -5,
+        "right": 5,
+        "bottom": -5,
+        "top": 5
+      },
+      "cam3": {
+        "type": "perspective",
+        "angle": 90,
+        "near": 0.1,
+        "far": 1000,
+        "location": {
+          "x": 150,
+          "y": 70,
+          "z": -190
+        },
+        "target": {
+          "x": -50,
+          "y": 0,
+          "z": -100
+        }
+      }
+    },
+    "graph": {
+      "rootid": "scene",
+      "scene": {
+        "type": "node",
+        "castshadows": true,
+        "receiveshadows": true,
+        "children": {
+          "nodesList": ["desertyard"],
+          "pointLight": {
+            "type": "pointlight",
+            "enabled": true,
+            "castshadow": true,
+            "color": {
+              "r": 1.0,
+              "g": 1.0,
+              "b": 1.0
+            },
+            "intensity": 100.0,
+            "position": {
+              "x": 0,
+              "y": 80,
+              "z": 0
+            }
+          },
+          "spotlight": {
+            "type": "spotlight",
+            "enabled": true,
+            "color": {
+              "r": 0.5,
+              "g": 0.6,
+              "b": 0.8
+            },
+            "intensity": 1000.0,
+            "decay": 2.0,
+
+            "target": {
+              "x": 50.0,
+              "y": 10.0,
+              "z": 0.0
+            },
+            "castshadow": true,
+            "angle": 30,
+            "penumbra": 1.0,
+            "shadowfar": 100,
+            "shadowmapsize": 1024,
+            "position": {
+              "x": 0.0,
+              "y": 200.0,
+              "z": 0.0
+            }
+          },
+          "directionalLight": {
+            "type": "directionallight",
+            "enabled": true,
+            "color": {
+              "r": 0.5,
+              "g": 0.6,
+              "b": 0.8
+            },
+            "intensity": 3.0,
+            "position": {
+              "x": 0.0,
+              "y": 100.0,
+              "z": 0.0
+            },
+            "castshadow": true,
+            "shadowleft": -50,
+            "shadowright": 50,
+            "shadowbottom": -50,
+            "shadowtop": 50,
+            "shadowfar": 100,
+            "shadowmapsize": 1024
+          }
+        }
+      },
+      "desertyard": {
+        "type": "node",
+        "castshadows": true,
+        "receiveshadows": true,
+        "transforms": [
+          {
+            "type": "scale",
+            "amount": {
+              "x": 100,
+              "y": 100,
+              "z": 100
+            }
+          }
+        ],
+        "children": {
+          "nodesList": [
+            "floor",
+            "box",
+            "leftwall",
+            "rightwall",
+            "backwall",
+            "frontwall",
+            "frontmetalwall",
+            "leftmetalwall",
+            "metalroof",
+            "barrels",
+            "sandbags",
+            "flag",
+            "rug",
+            "barrer",
+            "table",
+            "yellowpolygon",
+            "green1polygon",
+            "green2polygon"
+          ]
+        }
+      },
+      "floor": {
+        "type": "node",
+        "materialref": {
+          "materialId": "floorapp"
+        },
+        "children": {
+          "nodesList": ["floorinitial", "floorascent", "floorup", "floorupside"]
+        }
+      },
+      "floorupside": {
+        "type": "node",
+        "children": {
+          "rectangleprim": {
+            "type": "rectangle",
+            "xy1": {
+              "x": -0.75,
+              "y": -0.75
+            },
+            "xy2": {
+              "x": 0.75,
+              "y": 0.75
+            },
+            "parts_x": 1,
+            "parts_y": 1
+          }
+        },
+        "transforms": [
+          {
+            "type": "scale",
+            "amount": {
+              "x": 1.6665,
+              "y": 2.5,
+              "z": 1
+            }
+          },
+          {
+            "type": "translate",
+            "amount": {
+              "x": 0.75,
+              "y": 0.75,
+              "z": 3.875
+            }
+          },
+          {
+            "type": "rotate",
+            "amount": {
+              "x": 90,
+              "y": 0,
+              "z": 0
+            }
+          }
+        ]
+      },
+      "barrer": {
+        "type": "node",
+        "transforms": [
+          {
+            "type": "scale",
+            "amount": {
+              "x": 0.03,
+              "y": 0.03,
+              "z": 0.03
+            }
+          },
+          {
+            "type": "translate",
+            "amount": {
+              "x": 1.5,
+              "y": 0,
+              "z": 1.5
+            }
+          }
+        ],
+        "children": {
+          "nodesList": ["barrelbodyleft", "barrelbodyright", "barrelbase"]
+        }
+      },
+      "barrelbase": {
+        "type": "node",
+        "materialref": {
+          "materialId": "barrerbaseapp"
+        },
+        "transforms": [
+          {
+            "type": "scale",
+            "amount": { "x": 4, "y": 4, "z": 4 }
+          },
+          {
+            "type": "translate",
+            "amount": { "x": 0, "y": 19.25, "z": 0 }
+          }
+        ],
+        "children": {
+          "cylinderprim": {
+            "type": "cylinder",
+            "base": 1,
+            "top": 1,
+            "height": 0.1,
+            "slices": 32,
+            "stacks": 1,
+            "capsclose": true,
+            "thetaLength": 360
+          },
+          "lodsList": ["lod1"]
+        }
+      },
+      "barrelbodyleft": {
+        "type": "node",
+        "materialref": {
+          "materialId": "barrerapp"
+        },
+        "children": {
+          "nurbsprim": {
+            "type": "nurbs",
+            "degree_u": 2,
+            "degree_v": 10,
+            "parts_u": 40,
+            "parts_v": 40,
+            "controlpoints": [
+              { "x": -3.5, "y": 0, "z": 0, "w": 1 },
+              { "x": -5.5, "y": 2, "z": 0, "w": 1 },
+              { "x": -6.0, "y": 4, "z": 0, "w": 1 },
+              { "x": -6.5, "y": 6, "z": 0, "w": 1 },
+              { "x": -7.0, "y": 8, "z": 0, "w": 1 },
+              { "x": -7.5, "y": 10, "z": 0, "w": 1 },
+              { "x": -7.0, "y": 12, "z": 0, "w": 1 },
+              { "x": -6.5, "y": 14, "z": 0, "w": 1 },
+              { "x": -6.0, "y": 16, "z": 0, "w": 1 },
+              { "x": -5.5, "y": 18, "z": 0, "w": 1 },
+              { "x": -3.5, "y": 19, "z": 0, "w": 1 },
+              { "x": 0, "y": 0, "z": -7, "w": 1 },
+              { "x": 0, "y": 2, "z": -9.0, "w": 1 },
+              { "x": 0, "y": 4, "z": -11.0, "w": 1 },
+              { "x": 0, "y": 6, "z": -11.5, "w": 1 },
+              { "x": 0, "y": 8, "z": -11.5, "w": 1 },
+              { "x": 0, "y": 10, "z": -11.5, "w": 1 },
+              { "x": 0, "y": 12, "z": -11.5, "w": 1 },
+              { "x": 0, "y": 14, "z": -11.5, "w": 1 },
+              { "x": 0, "y": 16, "z": -11.0, "w": 1 },
+              { "x": 0, "y": 18, "z": -9.0, "w": 1 },
+              { "x": 0, "y": 19, "z": -7, "w": 1 },
+              { "x": 3.5, "y": 0, "z": 0, "w": 1 },
+              { "x": 5.5, "y": 2, "z": 0, "w": 1 },
+              { "x": 6.0, "y": 4, "z": 0, "w": 1 },
+              { "x": 6.5, "y": 6, "z": 0, "w": 1 },
+              { "x": 7.0, "y": 8, "z": 0, "w": 1 },
+              { "x": 7.5, "y": 10, "z": 0, "w": 1 },
+              { "x": 7.0, "y": 12, "z": 0, "w": 1 },
+              { "x": 6.5, "y": 14, "z": 0, "w": 1 },
+              { "x": 6.0, "y": 16, "z": 0, "w": 1 },
+              { "x": 5.5, "y": 18, "z": 0, "w": 1 },
+              { "x": 3.5, "y": 19, "z": 0, "w": 1 }
+            ]
+          },
+          "lodsList": ["lod1"]
+        }
+      },
+      "barrelbodyright": {
+        "type": "node",
+        "materialref": {
+          "materialId": "barrerapp"
+        },
+        "children": {
+          "nurbsprim": {
+            "type": "nurbs",
+            "degree_u": 2,
+            "degree_v": 10,
+            "parts_u": 40,
+            "parts_v": 40,
+            "controlpoints": [
+              { "x": -3.5, "y": 0, "z": 0, "w": 1 },
+              { "x": -5.5, "y": 2, "z": 0, "w": 1 },
+              { "x": -6.0, "y": 4, "z": 0, "w": 1 },
+              { "x": -6.5, "y": 6, "z": 0, "w": 1 },
+              { "x": -7.0, "y": 8, "z": 0, "w": 1 },
+              { "x": -7.5, "y": 10, "z": 0, "w": 1 },
+              { "x": -7.0, "y": 12, "z": 0, "w": 1 },
+              { "x": -6.5, "y": 14, "z": 0, "w": 1 },
+              { "x": -6.0, "y": 16, "z": 0, "w": 1 },
+              { "x": -5.5, "y": 18, "z": 0, "w": 1 },
+              { "x": -3.5, "y": 19, "z": 0, "w": 1 },
+              { "x": 0, "y": 0, "z": 7, "w": 1 },
+              { "x": 0, "y": 2, "z": 9.0, "w": 1 },
+              { "x": 0, "y": 4, "z": 11.0, "w": 1 },
+              { "x": 0, "y": 6, "z": 11.5, "w": 1 },
+              { "x": 0, "y": 8, "z": 11.5, "w": 1 },
+              { "x": 0, "y": 10, "z": 11.5, "w": 1 },
+              { "x": 0, "y": 12, "z": 11.5, "w": 1 },
+              { "x": 0, "y": 14, "z": 11.5, "w": 1 },
+              { "x": 0, "y": 16, "z": 11.0, "w": 1 },
+              { "x": 0, "y": 18, "z": 9.0, "w": 1 },
+              { "x": 0, "y": 19, "z": 7, "w": 1 },
+              { "x": 3.5, "y": 0, "z": 0, "w": 1 },
+              { "x": 5.5, "y": 2, "z": 0, "w": 1 },
+              { "x": 6.0, "y": 4, "z": 0, "w": 1 },
+              { "x": 6.5, "y": 6, "z": 0, "w": 1 },
+              { "x": 7.0, "y": 8, "z": 0, "w": 1 },
+              { "x": 7.5, "y": 10, "z": 0, "w": 1 },
+              { "x": 7.0, "y": 12, "z": 0, "w": 1 },
+              { "x": 6.5, "y": 14, "z": 0, "w": 1 },
+              { "x": 6.0, "y": 16, "z": 0, "w": 1 },
+              { "x": 5.5, "y": 18, "z": 0, "w": 1 },
+              { "x": 3.5, "y": 19, "z": 0, "w": 1 }
+            ]
+          },
+          "lodsList": ["lod1"]
+        }
+      },
+      "floorup": {
+        "type": "node",
+        "children": {
+          "rectangleprim": {
+            "type": "rectangle",
+            "xy1": {
+              "x": -0.75,
+              "y": -0.75
+            },
+            "xy2": {
+              "x": 0.75,
+              "y": 0.75
+            },
+            "parts_x": 1,
+            "parts_y": 1
+          }
+        },
+        "transforms": [
+          {
+            "type": "scale",
+            "amount": {
+              "x": 1,
+              "y": 1.635,
+              "z": 1
+            }
+          },
+          {
+            "type": "translate",
+            "amount": {
+              "x": -1.25,
+              "y": 0.75,
+              "z": 4.525
+            }
+          },
+          {
+            "type": "rotate",
+            "amount": {
+              "x": 90,
+              "y": 0,
+              "z": 0
+            }
+          }
+        ]
+      },
+      "floorascent": {
+        "type": "node",
+        "children": {
+          "rectangleprim": {
+            "type": "rectangle",
+            "xy1": {
+              "x": -0.75,
+              "y": -0.75
+            },
+            "xy2": {
+              "x": 0.75,
+              "y": 0.75
+            },
+            "parts_x": 1,
+            "parts_y": 1
+          }
+        },
+        "transforms": [
+          {
+            "type": "translate",
+            "amount": {
+              "x": -1.25,
+              "y": 0.375,
+              "z": 2.65
+            }
+          },
+          {
+            "type": "rotate",
+            "amount": {
+              "x": 60,
+              "y": 0,
+              "z": 0
+            }
+          }
+        ]
+      },
+      "floorinitial": {
+        "type": "node",
+        "children": {
+          "rectangleprim": {
+            "type": "rectangle",
+            "xy1": {
+              "x": -1,
+              "y": -1
+            },
+            "xy2": {
+              "x": 1,
+              "y": 1
+            },
+            "parts_x": 1,
+            "parts_y": 1
+          }
+        },
+        "transforms": [
+          {
+            "type": "translate",
+            "amount": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            }
+          },
+          {
+            "type": "rotate",
+            "amount": {
+              "x": -90,
+              "y": 0,
+              "z": 0
+            }
+          },
+          {
+            "type": "scale",
+            "amount": {
+              "x": 2,
+              "y": 2,
+              "z": 2
+            }
+          }
+        ],
+        "receiveshadows": true
+      },
+      "box": {
+        "type": "node",
+        "transforms": [
+          {
+            "type": "scale",
+            "amount": {
+              "x": 0.25,
+              "y": 0.25,
+              "z": 0.25
+            }
+          }
+        ],
+        "receiveshadows": true,
+        "castshadows": true,
+        "children": {
+          "nodesList": ["boxtopanddown", "boxside1", "boxside2"]
+        }
+      },
+      "boxtopanddown": {
+        "type": "node",
+        "transforms": [
+          {
+            "type": "translate",
+            "amount": {
+              "x": 0.5,
+              "y": 0.5,
+              "z": 0
+            }
+          }
+        ],
+        "materialref": {
+          "materialId": "boxtopapp"
+        },
+        "children": {
+          "nodesList": ["rectangle4", "rectangle3"]
+        }
+      },
+      "boxside1": {
+        "type": "node",
+        "transforms": [
+          {
+            "type": "translate",
+            "amount": {
+              "x": 0.5,
+              "y": 0.5,
+              "z": 0
+            }
+          }
+        ],
+        "materialref": {
+          "materialId": "boxside1app"
+        },
+        "children": {
+          "nodesList": ["rectangle1", "rectangle2"]
+        }
+      },
+      "boxside2": {
+        "type": "node",
+        "transforms": [
+          {
+            "type": "translate",
+            "amount": {
+              "x": 0.5,
+              "y": 0.5,
+              "z": 0
+            }
+          }
+        ],
+        "materialref": {
+          "materialId": "boxside2app"
+        },
+        "children": {
+          "nodesList": ["rectangle5", "rectangle6"]
+        }
+      },
+      "unitcube": {
+        "type": "node",
+        "children": {
+          "nodesList": [
+            "rectangle1",
+            "rectangle2",
+            "rectangle3",
+            "rectangle4",
+            "rectangle5",
+            "rectangle6"
+          ]
+        }
+      },
+      "rectangle1": {
+        "type": "node",
+        "transforms": [
+          {
+            "type": "translate",
+            "amount": {
+              "x": 0,
+              "y": 0,
+              "z": -0.5
+            }
+          },
+          {
+            "type": "rotate",
+            "amount": {
+              "x": 0,
+              "y": 180,
+              "z": 0
+            }
+          }
+        ],
+        "children": {
+          "nodesList": ["rectangleobject"]
+        }
+      },
+      "rectangle2": {
+        "type": "node",
+        "transforms": [
+          {
+            "type": "translate",
+            "amount": {
+              "x": 0,
+              "y": 0,
+              "z": 0.5
+            }
+          }
+        ],
+        "children": {
+          "nodesList": ["rectangleobject"]
+        }
+      },
+      "rectangle3": {
+        "type": "node",
+        "transforms": [
+          {
+            "type": "translate",
+            "amount": {
+              "x": 0,
+              "y": -0.5,
+              "z": 0
+            }
+          },
+          {
+            "type": "rotate",
+            "amount": {
+              "x": 90,
+              "y": 0,
+              "z": 0
+            }
+          }
+        ],
+        "children": {
+          "nodesList": ["rectangleobject"]
+        }
+      },
+      "rectangle4": {
+        "type": "node",
+        "transforms": [
+          {
+            "type": "translate",
+            "amount": {
+              "x": 0,
+              "y": 0.5,
+              "z": 0
+            }
+          },
+          {
+            "type": "rotate",
+            "amount": {
+              "x": -90,
+              "y": 0,
+              "z": 0
+            }
+          }
+        ],
+        "children": {
+          "nodesList": ["rectangleobject"]
+        }
+      },
+      "rectangle5": {
+        "type": "node",
+        "transforms": [
+          {
+            "type": "translate",
+            "amount": {
+              "x": -0.5,
+              "y": 0,
+              "z": 0
+            }
+          },
+          {
+            "type": "rotate",
+            "amount": {
+              "x": 0,
+              "y": -90,
+              "z": 0
+            }
+          }
+        ],
+        "children": {
+          "nodesList": ["rectangleobject"]
+        }
+      },
+      "rectangle6": {
+        "type": "node",
+        "transforms": [
+          {
+            "type": "translate",
+            "amount": {
+              "x": 0.5,
+              "y": 0,
+              "z": 0
+            }
+          },
+          {
+            "type": "rotate",
+            "amount": {
+              "x": 0,
+              "y": 90,
+              "z": 0
+            }
+          }
+        ],
+        "children": {
+          "nodesList": ["rectangleobject"]
+        }
+      },
+      "rectangleobject": {
+        "type": "node",
+        "children": {
+          "rectangleprim": {
+            "type": "rectangle",
+            "xy1": { "x": -0.5, "y": -0.5 },
+            "xy2": { "x": 0.5, "y": 0.5 }
+          },
+          "lodsList": ["lod1"]
+        }
+      },
+      "rectangle": {
+        "type": "node",
+        "children": {
+          "rectangleprim": {
+            "type": "rectangle",
+            "xy1": { "x": -0.5, "y": -0.5 },
+            "xy2": { "x": 0.5, "y": 0.5 }
+          }
+        }
+      },
+      "wall": {
+        "type": "node",
+        "transforms": [
+          {
+            "type": "scale",
+            "amount": {
+              "x": 1,
+              "y": 1,
+              "z": 1
+            }
+          }
+        ],
+        "children": {
+          "nodesList": ["rectangle"]
+        }
+      },
+      "leftwall": {
+        "type": "node",
+        "materialref": {
+          "materialId": "flagapp"
+        },
+        "children": {
+          "nodesList": [
+            "leftdownwall",
+            "leftupwall",
+            "polygon1wall",
+            "polygon2wall",
+            "polygon3wall",
+            "leftup2wall",
+            "polygon4wall"
+          ]
+        }
+      },
+      "leftdownwall": {
+        "type": "node",
+        "transforms": [
+          {
+            "type": "translate",
+            "amount": {
+              "x": -2,
+              "y": 0.5,
+              "z": 0
+            }
+          },
+          {
+            "type": "rotate",
+            "amount": {
+              "x": 0,
+              "y": 90,
+              "z": 0
+            }
+          },
+          {
+            "type": "scale",
+            "amount": {
+              "x": 4,
+              "y": 1,
+              "z": 2
+            }
+          }
+        ],
+        "children": {
+          "nodesList": ["wall"]
+        }
+      },
+      "polygon1wall": {
+        "type": "node",
+        "transforms": [
+          {
+            "type": "translate",
+            "amount": {
+              "x": -2,
+              "y": 0.46,
+              "z": 2.25
+            }
+          },
+          {
+            "type": "rotate",
+            "amount": {
+              "x": 64,
+              "y": 90,
+              "z": 0
+            }
+          },
+          {
+            "type": "scale",
+            "amount": {
+              "x": 0.12,
+              "y": 0.1,
+              "z": 0.1
+            }
+          }
+        ],
+        "children": {
+          "polygon": {
+            "type": "polygon",
+            "stacks": 10,
+            "slices": 3,
+            "radius": 5,
+            "color_c": {
+              "r": 0.5,
+              "g": 0.5,
+              "b": 0.5
+            },
+            "color_p": {
+              "r": 0.5,
+              "g": 0.5,
+              "b": 0.5
+            }
+          }
+        }
+      },
+      "polygon2wall": {
+        "type": "node",
+        "transforms": [
+          {
+            "type": "translate",
+            "amount": {
+              "x": -2,
+              "y": 0.9,
+              "z": 2.5
+            }
+          },
+          {
+            "type": "rotate",
+            "amount": {
+              "x": 245,
+              "y": 90,
+              "z": 0
+            }
+          },
+          {
+            "type": "scale",
+            "amount": {
+              "x": 0.12,
+              "y": 0.1,
+              "z": 0.1
+            }
+          }
+        ],
+        "children": {
+          "polygon": {
+            "type": "polygon",
+            "stacks": 10,
+            "slices": 3,
+            "radius": 5,
+            "color_c": {
+              "r": 0.5,
+              "g": 0.5,
+              "b": 0.5
+            },
+            "color_p": {
+              "r": 0.5,
+              "g": 0.5,
+              "b": 0.5
+            }
+          }
+        }
+      },
+      "polygon3wall": {
+        "type": "node",
+        "transforms": [
+          {
+            "type": "translate",
+            "amount": {
+              "x": -2,
+              "y": 0.72,
+              "z": 2.9
+            }
+          },
+          {
+            "type": "rotate",
+            "amount": {
+              "x": 60,
+              "y": 90,
+              "z": 0
+            }
+          },
+          {
+            "type": "scale",
+            "amount": {
+              "x": 0.07,
+              "y": 0.08,
+              "z": 0.1
+            }
+          }
+        ],
+        "children": {
+          "polygon": {
+            "type": "polygon",
+            "stacks": 10,
+            "slices": 3,
+            "radius": 5,
+            "color_c": {
+              "r": 0.5,
+              "g": 0.5,
+              "b": 0.5
+            },
+            "color_p": {
+              "r": 0.5,
+              "g": 0.5,
+              "b": 0.5
+            }
+          }
+        }
+      },
+      "leftup2wall": {
+        "type": "node",
+        "transforms": [
+          {
+            "type": "translate",
+            "amount": {
+              "x": -2,
+              "y": 0.8,
+              "z": 4.5
+            }
+          },
+          {
+            "type": "rotate",
+            "amount": {
+              "x": 0,
+              "y": 90,
+              "z": 0
+            }
+          },
+          {
+            "type": "scale",
+            "amount": {
+              "x": 2.5,
+              "y": 1.6,
+              "z": 1
+            }
+          }
+        ],
+        "children": {
+          "nodesList": ["wall"]
+        }
+      },
+      "polygon4wall": {
+        "type": "node",
+        "transforms": [
+          {
+            "type": "translate",
+            "amount": {
+              "x": -2.01,
+              "y": 1.1,
+              "z": 3.2
+            }
+          },
+          {
+            "type": "rotate",
+            "amount": {
+              "x": 0,
+              "y": 90,
+              "z": 0
+            }
+          },
+          {
+            "type": "scale",
+            "amount": {
+              "x": 0.12,
+              "y": 0.1,
+              "z": 0.1
+            }
+          }
+        ],
+        "children": {
+          "polygon": {
+            "type": "polygon",
+            "stacks": 10,
+            "slices": 6,
+            "radius": 6,
+            "color_c": {
+              "r": 0.5,
+              "g": 0.5,
+              "b": 0.5
+            },
+            "color_p": {
+              "r": 0.5,
+              "g": 0.5,
+              "b": 0.5
+            }
+          }
+        }
+      },
+      "rightwall": {
+        "type": "node",
+        "materialref": {
+          "materialId": "wallapp"
+        },
+        "children": {
+          "nodesList": ["rightDownWall", "rightUpWall"]
+        }
+      },
+      "rightDownWall": {
+        "type": "node",
+        "transforms": [
+          {
+            "type": "translate",
+            "amount": {
+              "x": 2,
+              "y": 0.5,
+              "z": 0
+            }
+          },
+          {
+            "type": "rotate",
+            "amount": {
+              "x": 0,
+              "y": -90,
+              "z": 0
+            }
+          },
+          {
+            "type": "scale",
+            "amount": {
+              "x": 4,
+              "y": 1,
+              "z": 1
+            }
+          }
+        ],
+        "children": {
+          "nodesList": ["wall"]
+        }
+      },
+      "leftupwall": {
+        "type": "node",
+        "transforms": [
+          {
+            "type": "translate",
+            "amount": {
+              "x": 2,
+              "y": 0.8,
+              "z": 3.875
+            }
+          },
+          {
+            "type": "rotate",
+            "amount": {
+              "x": 0,
+              "y": 90,
+              "z": 0
+            }
+          },
+          {
+            "type": "scale",
+            "amount": {
+              "x": 3.75,
+              "y": 1.6,
+              "z": 1
+            }
+          }
+        ],
+        "children": {
+          "nodesList": ["wall"]
+        }
+      },
+      "rightUpWall": {
+        "type": "node",
+        "transforms": [
+          {
+            "type": "translate",
+            "amount": {
+              "x": -0.5,
+              "y": 0.8,
+              "z": 3.25
+            }
+          },
+          {
+            "type": "rotate",
+            "amount": {
+              "x": 0,
+              "y": -90,
+              "z": 0
+            }
+          },
+          {
+            "type": "scale",
+            "amount": {
+              "x": 2.5,
+              "y": 1.6,
+              "z": 1
+            }
+          }
+        ],
+        "children": {
+          "nodesList": ["wall"]
+        }
+      },
+      "backwall": {
+        "type": "node",
+        "transforms": [
+          {
+            "type": "translate",
+            "amount": {
+              "x": 0,
+              "y": 0.5,
+              "z": -2
+            }
+          },
+          {
+            "type": "scale",
+            "amount": {
+              "x": 4,
+              "y": 1,
+              "z": 1
+            }
+          }
+        ],
+        "materialref": {
+          "materialId": "wallapp"
+        },
+        "children": {
+          "nodesList": ["wall"]
+        }
+      },
+      "frontwall": {
+        "type": "node",
+        "materialref": {
+          "materialId": "wallapp"
+        },
+        "children": {
+          "nodesList": ["frontLimitWall", "frontUpWall"]
+        }
+      },
+      "frontLimitWall": {
+        "type": "node",
+        "transforms": [
+          {
+            "type": "translate",
+            "amount": {
+              "x": 0,
+              "y": 0.8,
+              "z": 5.75
+            }
+          },
+          {
+            "type": "rotate",
+            "amount": {
+              "x": 0,
+              "y": 180,
+              "z": 0
+            }
+          },
+          {
+            "type": "scale",
+            "amount": {
+              "x": 4,
+              "y": 1.6,
+              "z": 1
+            }
+          }
+        ],
+        "children": {
+          "nodesList": ["wall"]
+        }
+      },
+      "frontUpWall": {
+        "type": "node",
+        "transforms": [
+          {
+            "type": "translate",
+            "amount": {
+              "x": 0.75,
+              "y": 0.8,
+              "z": 2
+            }
+          },
+          {
+            "type": "rotate",
+            "amount": {
+              "x": 0,
+              "y": 180,
+              "z": 0
+            }
+          },
+          {
+            "type": "scale",
+            "amount": {
+              "x": 2.5,
+              "y": 1.6,
+              "z": 1
+            }
+          }
+        ],
+        "children": {
+          "nodesList": ["wall"]
+        }
+      },
+      "frontmetalwall": {
+        "type": "node",
+        "transforms": [
+          {
+            "type": "translate",
+            "amount": {
+              "x": 0.5,
+              "y": 0.4,
+              "z": -1
+            }
+          },
+          {
+            "type": "rotate",
+            "amount": {
+              "x": 0,
+              "y": 180,
+              "z": 0
+            }
+          },
+          {
+            "type": "scale",
+            "amount": {
+              "x": 1.8,
+              "y": 0.8,
+              "z": 1
+            }
+          }
+        ],
+        "materialref": {
+          "materialId": "metalwallapp"
+        },
+        "children": {
+          "nodesList": ["wall"]
+        }
+      },
+      "leftmetalwall": {
+        "type": "node",
+        "transforms": [
+          {
+            "type": "translate",
+            "amount": {
+              "x": -0.4,
+              "y": 0.4,
+              "z": -1.5
+            }
+          },
+          {
+            "type": "rotate",
+            "amount": {
+              "x": 0,
+              "y": 90,
+              "z": 0
+            }
+          },
+          {
+            "type": "scale",
+            "amount": {
+              "x": 1,
+              "y": 0.8,
+              "z": 1
+            }
+          }
+        ],
+        "materialref": {
+          "materialId": "metalwallapp"
+        },
+        "children": {
+          "nodesList": ["wall"]
+        }
+      },
+      "metalroof": {
+        "type": "node",
+        "castshadows": true,
+        "transforms": [
+          {
+            "type": "translate",
+            "amount": {
+              "x": 0.8,
+              "y": 0.82,
+              "z": -1.5
+            }
+          },
+          {
+            "type": "rotate",
+            "amount": {
+              "x": 0,
+              "y": 90,
+              "z": 0
+            }
+          },
+          {
+            "type": "scale",
+            "amount": {
+              "x": 1,
+              "y": 0.5,
+              "z": 2.4
+            }
+          }
+        ],
+        "materialref": {
+          "materialId": "metalwallapp"
+        },
+        "children": {
+          "boxprim": {
+            "type": "box",
+            "xyz1": { "x": -0.5, "y": -0.5, "z": -0.5 },
+            "xyz2": { "x": 0.5, "y": -0.6, "z": 0.5 }
+          }
+        }
+      },
+      "barrel": {
+        "type": "node",
+        "transforms": [
+          {
+            "type": "translate",
+            "amount": {
+              "x": -0.5,
+              "y": 0.1,
+              "z": 0.5
+            }
+          },
+          {
+            "type": "scale",
+            "amount": {
+              "x": 0.3,
+              "y": 0.3,
+              "z": 0.3
+            }
+          }
+        ],
+        "materialref": {
+          "materialId": "rustymetalapp"
+        },
+        "children": {
+          "cylinder": {
+            "type": "cylinder",
+            "base": 0.4,
+            "top": 0.4,
+            "height": 1,
+            "slices": 32,
+            "stacks": 1,
+            "capsclose": true,
+            "thetaLength": 360
+          },
+          "lodsList": ["lod1"]
+        }
+      },
+      "barrels": {
+        "type": "node",
+        "children": {
+          "nodesList": ["barrel1", "barrel2", "barrel3", "barrel4", "barrel5"]
+        }
+      },
+      "barrel1": {
+        "type": "node",
+        "transforms": [
+          {
+            "type": "translate",
+            "amount": {
+              "x": -1.2,
+              "y": 0,
+              "z": -0.5
+            }
+          }
+        ],
+        "children": {
+          "nodesList": ["barrel"]
+        }
+      },
+      "barrel2": {
+        "type": "node",
+        "transforms": [
+          {
+            "type": "translate",
+            "amount": {
+              "x": -1.2,
+              "y": 0,
+              "z": 0
+            }
+          }
+        ],
+        "children": {
+          "nodesList": ["barrel"]
+        }
+      },
+      "barrel3": {
+        "type": "node",
+        "transforms": [
+          {
+            "type": "translate",
+            "amount": {
+              "x": 2.2,
+              "y": 0.62,
+              "z": 0
+            }
+          },
+          {
+            "type": "rotate",
+            "amount": {
+              "x": 90,
+              "y": 0,
+              "z": 0
+            }
+          }
+        ],
+        "children": {
+          "nodesList": ["barrel"]
+        }
+      },
+      "barrel4": {
+        "type": "node",
+        "transforms": [
+          {
+            "type": "translate",
+            "amount": {
+              "x": 1.5,
+              "y": 0.75,
+              "z": 2
+            }
+          }
+        ],
+        "children": {
+          "nodesList": ["barrel"]
+        }
+      },
+      "barrel5": {
+        "type": "node",
+        "transforms": [
+          {
+            "type": "translate",
+            "amount": {
+              "x": 1.8,
+              "y": 0.75,
+              "z": 2
+            }
+          }
+        ],
+        "children": {
+          "nodesList": ["barrel"]
+        }
+      },
+      "lod1": {
+        "type": "lod",
+        "lodNodes": [
+          {
+            "nodeId": "rectanglelod",
+
+            "mindist": 500
+          }
+        ]
+      },
+      "rectanglelod": {
+        "type": "node",
+        "transforms": [
+          {
+            "type": "translate",
+            "amount": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            }
+          },
+          {
+            "type": "scale",
+            "amount": {
+              "x": 0.1,
+              "y": 0.1,
+              "z": 0.1
+            }
+          },
+          {
+            "type": "rotate",
+            "amount": {
+              "x": 90,
+              "y": 0,
+              "z": 0
+            }
+          }
+        ],
+        "children": {
+          "rectangleprim": {
+            "type": "rectangle",
+            "xy1": { "x": -0.1, "y": -0.1 },
+            "xy2": { "x": 0.1, "y": 0.1 }
+          }
+        }
+      },
+      "sandbag": {
+        "type": "node",
+        "transforms": [
+          {
+            "type": "translate",
+            "amount": {
+              "x": 0,
+              "y": 0,
+              "z": -0.5
+            }
+          },
+          {
+            "type": "scale",
+            "amount": {
+              "x": 0.6,
+              "y": 0.5,
+              "z": 0.6
+            }
+          }
+        ],
+        "materialref": {
+          "materialId": "sandbagapp"
+        },
+        "children": {
+          "nodesList": [
+            "mainbodysandbag",
+            "endleftsandbag",
+            "endrightsandbag",
+            "endbacksandbag",
+            "endfrontsandbag"
+          ]
+        }
+      },
+      "mainbodysandbag": {
+        "type": "node",
+        "transforms": [
+          {
+            "type": "translate",
+            "amount": {
+              "x": 0,
+              "y": 0.11,
+              "z": 2
+            }
+          },
+          {
+            "type": "rotate",
+            "amount": {
+              "x": 0,
+              "y": 90,
+              "z": 0
+            }
+          },
+          {
+            "type": "scale",
+            "amount": {
+              "x": 0.3,
+              "y": 1.8,
+              "z": 0.2
+            }
+          }
+        ],
+        "materialref": {
+          "materialId": "sandbagapp"
+        },
+        "children": {
+          "boxprim": {
+            "type": "box",
+            "xyz1": { "x": -0.5, "y": -0.5, "z": -0.5 },
+            "xyz2": { "x": 0.5, "y": -0.6, "z": 0.5 }
+          },
+          "lodsList": ["lod1"]
+        }
+      },
+      "endleftsandbag": {
+        "type": "node",
+        "transforms": [
+          {
+            "type": "translate",
+            "amount": {
+              "x": -0.1,
+              "y": 0.11,
+              "z": 2
+            }
+          },
+          {
+            "type": "rotate",
+            "amount": {
+              "x": 90,
+              "y": 0,
+              "z": 0
+            }
+          },
+          {
+            "type": "scale",
+            "amount": {
+              "x": 0.1,
+              "y": 0.1,
+              "z": 0.3
+            }
+          }
+        ],
+        "materialref": {
+          "materialId": "sandbagapp"
+        },
+        "children": {
+          "cylinder": {
+            "type": "cylinder",
+            "base": 0.3,
+            "top": 0.3,
+            "height": 3,
+            "slices": 32,
+            "stacks": 1,
+            "capsclose": true,
+            "thetaLength": 360
+          },
+          "lodsList": ["lod1"]
+        }
+      },
+      "endrightsandbag": {
+        "type": "node",
+        "transforms": [
+          {
+            "type": "translate",
+            "amount": {
+              "x": 0.1,
+              "y": 0.11,
+              "z": 2
+            }
+          },
+          {
+            "type": "rotate",
+            "amount": {
+              "x": 90,
+              "y": 0,
+              "z": 0
+            }
+          },
+          {
+            "type": "scale",
+            "amount": {
+              "x": 0.1,
+              "y": 0.1,
+              "z": 0.3
+            }
+          }
+        ],
+        "materialref": {
+          "materialId": "sandbagapp"
+        },
+        "children": {
+          "cylinder": {
+            "type": "cylinder",
+            "base": 0.3,
+            "top": 0.3,
+            "height": 3,
+            "slices": 32,
+            "stacks": 1,
+            "capsclose": true,
+            "thetaLength": 360
+          },
+          "lodsList": ["lod1"]
+        }
+      },
+      "endbacksandbag": {
+        "type": "node",
+        "transforms": [
+          {
+            "type": "translate",
+            "amount": {
+              "x": 0,
+              "y": 0.11,
+              "z": 1.85
+            }
+          },
+          {
+            "type": "rotate",
+            "amount": {
+              "x": 0,
+              "y": 0,
+              "z": 90
+            }
+          },
+          {
+            "type": "scale",
+            "amount": {
+              "x": 0.29,
+              "y": 0.12,
+              "z": 0.2
+            }
+          }
+        ],
+        "materialref": {
+          "materialId": "sandbagapp"
+        },
+        "children": {
+          "cylinder": {
+            "type": "cylinder",
+            "base": 0.3,
+            "top": 0.3,
+            "height": 2,
+            "slices": 32,
+            "stacks": 1,
+            "capsclose": true,
+            "thetaLength": 360
+          },
+          "lodsList": ["lod1"]
+        }
+      },
+      "endfrontsandbag": {
+        "type": "node",
+        "transforms": [
+          {
+            "type": "translate",
+            "amount": {
+              "x": 0,
+              "y": 0.11,
+              "z": 2.15
+            }
+          },
+          {
+            "type": "rotate",
+            "amount": {
+              "x": 0,
+              "y": 0,
+              "z": 90
+            }
+          },
+          {
+            "type": "scale",
+            "amount": {
+              "x": 0.29,
+              "y": 0.12,
+              "z": 0.2
+            }
+          }
+        ],
+        "materialref": {
+          "materialId": "sandbagapp"
+        },
+        "children": {
+          "cylinder": {
+            "type": "cylinder",
+            "base": 0.3,
+            "top": 0.3,
+            "height": 2,
+            "slices": 32,
+            "stacks": 1,
+            "capsclose": true,
+            "thetaLength": 360
+          },
+          "lodsList": ["lod1"]
+        }
+      },
+      "sandbags": {
+        "type": "node",
+        "children": {
+          "nodesList": [
+            "sandbag1",
+            "sandbag2",
+            "sandbag3",
+            "sandbag4",
+            "sandbag5"
+          ]
+        }
+      },
+      "sandbag1": {
+        "type": "node",
+        "transforms": [
+          {
+            "type": "translate",
+            "amount": {
+              "x": -1.8,
+              "y": 0,
+              "z": -1.6
+            }
+          }
+        ],
+        "children": {
+          "nodesList": ["sandbag"]
+        }
+      },
+      "sandbag2": {
+        "type": "node",
+        "transforms": [
+          {
+            "type": "translate",
+            "amount": {
+              "x": -0.1,
+              "y": 0.75,
+              "z": 2
+            }
+          }
+        ],
+        "children": {
+          "nodesList": ["sandbag"]
+        }
+      },
+      "sandbag3": {
+        "type": "node",
+        "transforms": [
+          {
+            "type": "translate",
+            "amount": {
+              "x": 0,
+              "y": 0.82,
+              "z": 2
+            }
+          }
+        ],
+        "children": {
+          "nodesList": ["sandbag"]
+        }
+      },
+      "sandbag4": {
+        "type": "node",
+        "transforms": [
+          {
+            "type": "translate",
+            "amount": {
+              "x": 0.1,
+              "y": 0.75,
+              "z": 2
+            }
+          }
+        ],
+        "children": {
+          "nodesList": ["sandbag"]
+        }
+      },
+      "sandbag5": {
+        "type": "node",
+        "transforms": [
+          {
+            "type": "translate",
+            "amount": {
+              "x": -1.8,
+              "y": 0,
+              "z": -2
+            }
+          }
+        ],
+        "children": {
+          "nodesList": ["sandbag"]
+        }
+      },
+
+      "flag": {
+        "type": "node",
+        "transforms": [
+          {
+            "type": "translate",
+            "amount": {
+              "x": 0,
+              "y": 1,
+              "z": -0.5
+            }
+          },
+          {
+            "type": "scale",
+            "amount": {
+              "x": 0.5,
+              "y": 0.5,
+              "z": 0.5
+            }
+          }
+        ],
+        "children": {
+          "nodesList": ["flagbody", "flagpole"]
+        }
+      },
+      "flagbody": {
+        "type": "node",
+        "transforms": [
+          {
+            "type": "translate",
+            "amount": {
+              "x": -0.2,
+              "y": 0.6,
+              "z": -1.5
+            }
+          },
+          {
+            "type": "rotate",
+            "amount": {
+              "x": 0,
+              "y": 45,
+              "z": 0
+            }
+          },
+          {
+            "type": "scale",
+            "amount": {
+              "x": 0.6,
+              "y": 0.4,
+              "z": 0.5
+            }
+          }
+        ],
+        "materialref": {
+          "materialId": "flagapp"
+        },
+        "children": {
+          "rectangleprim": {
+            "type": "rectangle",
+            "xy1": {
+              "x": -1,
+              "y": -1
+            },
+            "xy2": {
+              "x": 1,
+              "y": 1
+            },
+            "parts_x": 1,
+            "parts_y": 1
+          },
+          "lodsList": ["lod1"]
+        }
+      },
+      "flagpole": {
+        "type": "node",
+        "transforms": [
+          {
+            "type": "translate",
+            "amount": {
+              "x": -0.6,
+              "y": 0.4,
+              "z": -1.1
+            }
+          },
+          {
+            "type": "scale",
+            "amount": {
+              "x": 0.5,
+              "y": 0.5,
+              "z": 0.5
+            }
+          }
+        ],
+        "materialref": {
+          "materialId": "flagpoleapp"
+        },
+        "children": {
+          "cylinder": {
+            "type": "cylinder",
+            "base": 0.1,
+            "top": 0.1,
+            "height": 3,
+            "slices": 32,
+            "stacks": 1,
+            "capsclose": true,
+            "thetaLength": 360
+          },
+          "lodsList": ["lod2"]
+        }
+      },
+      "lod2": {
+        "type": "lod",
+        "lodNodes": [
+          {
+            "nodeId": "flaglod",
+            "mindist": 500
+          }
+        ]
+      },
+      "flaglod": {
+        "type": "node",
+        "transforms": [
+          {
+            "type": "translate",
+            "amount": {
+              "x": -0.2,
+              "y": 0.6,
+              "z": -1.5
+            }
+          },
+          {
+            "type": "rotate",
+            "amount": {
+              "x": 0,
+              "y": 45,
+              "z": 0
+            }
+          },
+          {
+            "type": "scale",
+            "amount": {
+              "x": 2,
+              "y": 2,
+              "z": 2
+            }
+          },
+          {
+            "type": "scale",
+            "amount": {
+              "x": 0.6,
+              "y": 0.4,
+              "z": 0.5
+            }
+          }
+        ],
+        "materialref": {
+          "materialId": "flagapp"
+        },
+        "children": {
+          "rectangleprim": {
+            "type": "rectangle",
+            "xy1": {
+              "x": -1,
+              "y": -1
+            },
+            "xy2": {
+              "x": 1,
+              "y": 1
+            },
+            "parts_x": 1,
+            "parts_y": 1
+          }
+        }
+      },
+      "rug": {
+        "type": "node",
+        "children": {
+          "rectangleprim": {
+            "type": "rectangle",
+            "xy1": {
+              "x": -1,
+              "y": -1
+            },
+            "xy2": {
+              "x": 1,
+              "y": 1
+            },
+            "parts_x": 1,
+            "parts_y": 1
+          }
+        },
+        "materialref": {
+          "materialId": "rugapp"
+        },
+        "transforms": [
+          {
+            "type": "translate",
+            "amount": {
+              "x": 0.2,
+              "y": 0.01,
+              "z": -1.5
+            }
+          },
+          {
+            "type": "rotate",
+            "amount": {
+              "x": -90,
+              "y": 0,
+              "z": 90
+            }
+          },
+          {
+            "type": "scale",
+            "amount": {
+              "x": 0.4,
+              "y": 0.4,
+              "z": 0.4
+            }
+          }
+        ],
+        "receiveshadows": true
+      },
+      "table": {
+        "type": "node",
+        "castshadow": true,
+        "receiveshadow": true,
+        "transforms": [
+          { "type": "translate", "amount": { "x": 0.2, "y": 0.1, "z": -1.5 } },
+          { "type": "rotate", "amount": { "x": 0, "y": 90, "z": 0 } },
+          { "type": "scale", "amount": { "x": 0.4, "y": 0.4, "z": 0.3 } }
+        ],
+        "materialref": {
+          "materialId": "tableapp"
+        },
+        "children": {
+          "nodesList": [
+            "table_top",
+            "table_leg_left_01",
+            "table_leg_left_02",
+            "table_leg_right_01",
+            "table_leg_right_02"
+          ]
+        }
+      },
+      "table_top": {
+        "type": "node",
+        "transforms": [
+          { "type": "translate", "amount": { "x": 0, "y": 0.5, "z": 0 } },
+          { "type": "rotate", "amount": { "x": 0, "y": 0, "z": 0 } },
+          { "type": "scale", "amount": { "x": 1, "y": 0.1, "z": 2 } }
+        ],
+        "children": {
+          "box_prim": {
+            "type": "box",
+            "xyz1": { "x": -0.5, "y": -0.5, "z": -0.5 },
+            "xyz2": { "x": 0.5, "y": 0.5, "z": 0.5 }
+          }
+        }
+      },
+      "table_leg_left_01": {
+        "type": "node",
+        "transforms": [
+          { "type": "translate", "amount": { "x": 0.4, "y": 0.1, "z": 0.9 } },
+          { "type": "rotate", "amount": { "x": 0, "y": 0, "z": 0 } },
+          { "type": "scale", "amount": { "x": 0.1, "y": 0.8, "z": 0.1 } }
+        ],
+        "children": {
+          "box_prim": {
+            "type": "box",
+            "xyz1": { "x": -0.5, "y": -0.5, "z": -0.5 },
+            "xyz2": { "x": 0.5, "y": 0.5, "z": 0.5 }
+          }
+        }
+      },
+      "table_leg_left_02": {
+        "type": "node",
+        "transforms": [
+          { "type": "translate", "amount": { "x": -0.4, "y": 0.1, "z": 0.9 } },
+          { "type": "rotate", "amount": { "x": 0, "y": 0, "z": 0 } },
+          { "type": "scale", "amount": { "x": 0.1, "y": 0.8, "z": 0.1 } }
+        ],
+        "children": {
+          "box_prim": {
+            "type": "box",
+            "xyz1": { "x": -0.5, "y": -0.5, "z": -0.5 },
+            "xyz2": { "x": 0.5, "y": 0.5, "z": 0.5 }
+          }
+        }
+      },
+      "table_leg_right_01": {
+        "type": "node",
+        "transforms": [
+          { "type": "translate", "amount": { "x": 0.4, "y": 0.1, "z": -0.9 } },
+          { "type": "rotate", "amount": { "x": 0, "y": 0, "z": 0 } },
+          { "type": "scale", "amount": { "x": 0.1, "y": 0.8, "z": 0.1 } }
+        ],
+        "children": {
+          "box_prim": {
+            "type": "box",
+            "xyz1": { "x": -0.5, "y": -0.5, "z": -0.5 },
+            "xyz2": { "x": 0.5, "y": 0.5, "z": 0.5 }
+          }
+        }
+      },
+      "table_leg_right_02": {
+        "type": "node",
+        "transforms": [
+          { "type": "translate", "amount": { "x": -0.4, "y": 0.1, "z": -0.9 } },
+          { "type": "rotate", "amount": { "x": 0, "y": 0, "z": 0 } },
+          { "type": "scale", "amount": { "x": 0.1, "y": 0.8, "z": 0.1 } }
+        ],
+        "children": {
+          "box_prim": {
+            "type": "box",
+            "xyz1": { "x": -0.5, "y": -0.5, "z": -0.5 },
+            "xyz2": { "x": 0.5, "y": 0.5, "z": 0.5 }
+          }
+        }
+      },
+      "yellowpolygon": {
+        "type": "node",
+        "materialref": {
+          "materialId": "polygonyellowapp"
+        },
+        "transforms": [
+          {
+            "type": "translate",
+            "amount": {
+              "x": 1.6,
+              "y": 0.4,
+              "z": -1.99
+            }
+          },
+          {
+            "type": "rotate",
+            "amount": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            }
+          },
+          {
+            "type": "scale",
+            "amount": {
+              "x": 0.1,
+              "y": 0.1,
+              "z": 0.1
+            }
+          }
+        ],
+        "children": {
+          "polygon": {
+            "type": "polygon",
+            "stacks": 10,
+            "slices": 6,
+            "radius": 3,
+            "color_c": {
+              "r": 0.5,
+              "g": 0.5,
+              "b": 0.5
+            },
+            "color_p": {
+              "r": 0.5,
+              "g": 0.5,
+              "b": 0.5
+            }
+          },
+          "lodsList": ["lod1"]
+        }
+      },
+      "green1polygon": {
+        "type": "node",
+        "materialref": {
+          "materialId": "polygongreenapp"
+        },
+        "transforms": [
+          {
+            "type": "translate",
+            "amount": {
+              "x": 1.5,
+              "y": 0.4,
+              "z": -1.98
+            }
+          },
+          {
+            "type": "rotate",
+            "amount": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            }
+          },
+          {
+            "type": "scale",
+            "amount": {
+              "x": 0.1,
+              "y": 0.1,
+              "z": 0.1
+            }
+          }
+        ],
+        "children": {
+          "polygon": {
+            "type": "polygon",
+            "stacks": 10,
+            "slices": 7,
+            "radius": 1,
+            "color_c": {
+              "r": 0.5,
+              "g": 0.5,
+              "b": 0.5
+            },
+            "color_p": {
+              "r": 0.5,
+              "g": 0.5,
+              "b": 0.5
+            }
+          },
+          "lodsList": ["lod1"]
+        }
+      },
+      "green2polygon": {
+        "type": "node",
+        "materialref": {
+          "materialId": "polygongreenapp"
+        },
+        "transforms": [
+          {
+            "type": "translate",
+            "amount": {
+              "x": 1.7,
+              "y": 0.4,
+              "z": -1.98
+            }
+          },
+          {
+            "type": "rotate",
+            "amount": {
+              "x": 0,
+              "y": 0,
+              "z": 180
+            }
+          },
+          {
+            "type": "scale",
+            "amount": {
+              "x": 0.1,
+              "y": 0.1,
+              "z": 0.1
+            }
+          }
+        ],
+        "children": {
+          "polygon": {
+            "type": "polygon",
+            "stacks": 10,
+            "slices": 3,
+            "radius": 1,
+            "color_c": {
+              "r": 0.5,
+              "g": 0.5,
+              "b": 0.5
+            },
+            "color_p": {
+              "r": 0.5,
+              "g": 0.5,
+              "b": 0.5
+            }
+          },
+          "lodsList": ["lod1"]
+        }
+      }
+    }
+  }
+}
